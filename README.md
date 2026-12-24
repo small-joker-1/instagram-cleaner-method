@@ -2,7 +2,7 @@
 
 See who doesn't follow you back. Count followers, following, and non-followers from an [Instagram data export](https://followclean.net/instagram-data-export-guide). The arithmetic runs on your computer. This repository does not ask for an Instagram password, and it does not upload the ZIP.
 
-[![FollowClean reading an export ZIP in the browser](docs/instagram-cleaner.jpg)](https://followclean.net/?workspace=zip)
+[![FollowClean reading an export ZIP in the browser](docs/followclean-zip-upload.jpg)](https://followclean.net/?workspace=zip)
 
 [FollowClean](https://followclean.net) reads the same JSON files in the browser and turns the result into a list you can review. Accounts, reports, and the website source are not in this repository.
 
@@ -45,7 +45,7 @@ npm test
 
 ## The comparison
 
-[![How to see who does not follow you back on Instagram](docs/not-following-back.jpg)](https://followclean.net/blog/how-to-see-who-doesnt-follow-you-back-on-instagram)
+[![How to see who does not follow you back on Instagram](docs/followclean-not-following-back.jpg)](https://followclean.net/blog/how-to-see-who-doesnt-follow-you-back-on-instagram)
 
 The two lists are sets of usernames. The sample export contains:
 
@@ -66,7 +66,7 @@ One export is the state of those two lists when Instagram built the file. It doe
 
 ## The JSON files
 
-[![Instagram data export guide](docs/export-guide.jpg)](https://followclean.net/instagram-data-export-guide)
+[![Instagram data export guide](docs/followclean-export-guide.jpg)](https://followclean.net/instagram-data-export-guide)
 
 Request **Followers and following** as **JSON**. The files this script reads are:
 
