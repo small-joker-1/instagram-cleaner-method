@@ -23,9 +23,9 @@ data export. Everything is read on this computer.
   you-dont-follow-back
 
 The same comparison on the web:
-  https://instagramcleaner.com/
-  https://instagramcleaner.com/instagram-data-export-guide
-  https://instagramcleaner.com/blog/how-to-see-who-doesnt-follow-you-back-on-instagram`);
+  https://followclean.net/?workspace=zip
+  https://followclean.net/instagram-data-export-guide
+  https://followclean.net/blog/how-to-see-who-doesnt-follow-you-back-on-instagram`);
 }
 
 const args = process.argv.slice(2);
